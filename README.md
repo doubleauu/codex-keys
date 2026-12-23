@@ -39,7 +39,7 @@ CodexHost 统一 Host 扩展。v1.1.0 新增独立管理页，和聊天中的 **
 
 ## 开发与验证
 
-在仓库根目录用 PowerShell 运行以下命令。打包只包含清单和 web、page 下的六个运行文件。浏览器测试需 Chrome 和 playwright-core，可使用本机 CodexHost 自带的库。
+在仓库根目录用 PowerShell 运行以下命令。安装包包含清单、插件图标 `assets/icon.png` 和 web、page 下的六个运行文件。图标的矢量源文件保存在 `assets/icon.svg`。浏览器测试需 Chrome 和 playwright-core，可使用本机 CodexHost 自带的库。
 
 ```powershell
 node --test tests/bindings.test.mjs

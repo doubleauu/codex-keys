@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="chassis" x1="0.12" y1="0" x2="0.88" y2="1">
+      <stop offset="0%" stop-color="#144175"/>
+      <stop offset="52%" stop-color="#0B294E"/>
+      <stop offset="100%" stop-color="#061932"/>
+    </linearGradient>
+    <radialGradient id="sheen" cx="0.22" cy="0.14" r="0.78">
+      <stop offset="0%" stop-color="#7CC0FF" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#22C49A" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="keyWhiteFace" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#F1F5FA"/>
+      <stop offset="100%" stop-color="#E1E8F2"/>
+    </linearGradient>
+    <linearGradient id="keyWhiteSkirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C6D2E2"/>
+      <stop offset="100%" stop-color="#90A4BF"/>
+    </linearGradient>
+    <linearGradient id="keyJadeFace" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#29D4A6"/>
+      <stop offset="55%" stop-color="#18B48B"/>
+      <stop offset="100%" stop-color="#0F8E6D"/>
+    </linearGradient>
+    <linearGradient id="keyJadeSkirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0C785B"/>
+      <stop offset="100%" stop-color="#074F3C"/>
+    </linearGradient>
+    <linearGradient id="keyGhostFace" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0%" stop-color="#1A4B82"/>
+      <stop offset="100%" stop-color="#103159"/>
+    </linearGradient>
+    <linearGradient id="keyGhostSkirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B2444"/>
+      <stop offset="100%" stop-color="#06172D"/>
+    </linearGradient>
+    <filter id="drop" x="-15%" y="-12%" width="130%" height="136%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#020B18" flood-opacity="0.46"/>
+    </filter>
+  </defs>
+
+  <!-- Full-bleed CodexHost maritime navy chassis (host masks outer corners per slot) -->
+  <rect width="512" height="512" fill="url(#chassis)"/>
+  <rect width="512" height="512" fill="url(#sheen)"/>
+
+  <!-- Off-diagonal quiet recessed mechanical keys (establishes keyboard matrix without competing at 14-16px) -->
+  <g opacity="0.92">
+    <!-- Top-right recessed key -->
+    <rect x="270" y="60" width="184" height="182" rx="40" fill="url(#keyGhostSkirt)"/>
+    <rect x="270" y="58" width="184" height="162" rx="38" fill="url(#keyGhostFace)"/>
+    <rect x="272" y="60" width="180" height="158" rx="36" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="3"/>
+    <circle cx="362" cy="139" r="10" fill="#89B5E5" fill-opacity="0.28"/>
+
+    <!-- Bottom-left recessed key -->
+    <rect x="58" y="272" width="184" height="182" rx="40" fill="url(#keyGhostSkirt)"/>
+    <rect x="58" y="270" width="184" height="162" rx="38" fill="url(#keyGhostFace)"/>
+    <rect x="60" y="272" width="180" height="158" rx="36" fill="none" stroke="#FFFFFF" stroke-opacity="0.13" stroke-width="3"/>
+    <rect x="128" y="346" width="44" height="10" rx="5" fill="#89B5E5" fill-opacity="0.26"/>
+  </g>
+
+  <!-- Primary active keycap 1: Top-left Alabaster Modifier Key (^) -->
+  <g filter="url(#drop)">
+    <rect x="58" y="60" width="184" height="182" rx="40" fill="url(#keyWhiteSkirt)"/>
+    <rect x="58" y="58" width="184" height="162" rx="38" fill="url(#keyWhiteFace)"/>
+    <rect x="60.5" y="60.5" width="179" height="157" rx="35.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="3"/>
+    <path d="M 104 162 L 150 110 L 196 162" fill="none" stroke="#082040" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Primary active keycap 2: Bottom-right CodexHost Jade-Emerald Action Key (/) -->
+  <g filter="url(#drop)">
+    <rect x="270" y="272" width="184" height="182" rx="40" fill="url(#keyJadeSkirt)"/>
+    <rect x="270" y="270" width="184" height="162" rx="38" fill="url(#keyJadeFace)"/>
+    <rect x="272.5" y="272.5" width="179" height="157" rx="35.5" fill="none" stroke="#A7F7DF" stroke-opacity="0.52" stroke-width="3"/>
+    <path d="M 389 304 L 335 398" fill="none" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round"/>
+  </g>
+</svg>

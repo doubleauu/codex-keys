@@ -8,6 +8,9 @@ test('package declares Web and independent management entries with local styles'
   const mf = JSON.parse(readFileSync(new URL('../manifest.json', import.meta.url)))
   assert.equal(mf.manifestVersion, 2)
   assert.equal(mf.backend, undefined)
+  const icon = readFileSync(new URL('../' + mf.icon, import.meta.url))
+  assert.equal(icon.subarray(0, 8).toString('hex'), '89504e470d0a1a0a')
+  assert.ok(icon.length <= 128 * 1024)
   for (const surface of [mf.web, mf.page]) {
     assert.equal(surface.apiVersion, 1)
     for (const field of ['entry', 'style'])

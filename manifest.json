@@ -14,6 +14,7 @@
     "en": "Navigate chats and tabs, find text, open tools and use the command menu. Browser and OS reservations still apply. No backend.",
     "zh-CN": "切换会话与标签页、查找聊天内容、打开命令菜单及工作区工具。系统或浏览器保留键可能无法传给插件。纯前端，无后台服务。"
   },
+  "icon": "assets/icon.png",
   "categories": [
     "workflow",
     "interface"
